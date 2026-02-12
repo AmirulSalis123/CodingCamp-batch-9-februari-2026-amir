@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>Company - Amirul Salis</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Amirul<span>Salis</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active" id="nav-home">Home</a></li>
+            <li><a href="#profile" id="nav-profile">Our Profile</a></li>
+            <li><a href="#message-section">Message Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home-section">
+        <div class="banner">
+            <span class="welcome-tag" id="welcomeMessage">Hi, !</span>
+            <h1>Welcome To Amirul Salis Website</h1>
+            <p>Innovative solutions, global perspective.</p>
+            <div class="banner-image-placeholder">
+                📸 Photo Banner — Together we build the future
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="headquarter">
+                <h2>Our Headquarter</h2>
+                <div class="city-cards">
+                    <div class="city-card">🏢 Jakarta</div>
+                    <div class="city-card">🏢 Bandung</div>
+                    <div class="city-card">🏢 Surabaya</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFILE SECTION -->
+    <section id="profile" class="profile-section" style="display: none;">
+        <div class="banner profile-banner">
+            <h1>Our Profile</h1>
+            <p>Perusahaan inovasi teknologi berkelanjutan</p>
+            <div class="banner-image-placeholder">
+                🌍 Photo Banner Profile — Kolaborasi Tim Global
+            </div>
+        </div>
+        <div class="container">
+            <div class="about-section">
+                <h2>About The Company</h2>
+                <p><strong>Company Amirul Salis</strong> didirikan pada tahun 2026. Kami bergerak di bidang solusi digital dan konsultasi IT.</p>
+            </div>
+            <div class="visimisi-section">
+                <h2>Vision & Mission</h2>
+                <div class="visimisi-grid">
+                    <div class="visi">
+                        <h3>🌟 Vision</h3>
+                        <p>Menjadi mitra transformasi digital terdepan di Asia Tenggara pada tahun 2030.</p>
+                    </div>
+                    <div class="misi">
+                        <h3>🎯 Mission</h3>
+                        <ul>
+                            <li>Menyediakan solusi perangkat lunak berkualitas tinggi</li>
+                            <li>Membangun sumber daya manusia yang unggul</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MESSAGE US SECTION -->
+    <div class="container" id="message-section">
+        <div class="message-section">
+            <!-- FORM KIRI -->
+            <div class="form-container">
+                <h2>📬 Message Us</h2>
+                <form id="messageForm">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" name="name" placeholder="Harfi Novianti" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="birthdate">Tanggal Lahir</label>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Jenis Kelamin</label>
+                        <div class="radio-group">
+                            <div>
+                                <input type="radio" id="laki" name="gender" value="Laki-Laki" required>
+                                <label for="laki">Laki-Laki</label>
+                            </div>
+                            <div>
+                                <input type="radio" id="perempuan" name="gender" value="Perempuan" required>
+                                <label for="perempuan">Perempuan</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">SUBMIT</button>
+                </form>
+            </div>
+            
+            <!-- RESULT KANAN -->
+            <div class="result-container">
+                <h2>📋 Submitted Info</h2>
+                <div class="current-date" id="currentDateDisplay"></div>
+                <div id="formResult" class="result-card">
+                    <div class="result-item">
+                        <strong>Nama:</strong> 
+                        <span id="resultName">-</span>
+                    </div>
+                    <div class="result-item">
+                        <strong>Tanggal Lahir:</strong> 
+                        <span id="resultBirthdate">-</span>
+                    </div>
+                    <div class="result-item">
+                        <strong>Jenis Kelamin:</strong> 
+                        <span id="resultGender">-</span>
+                    </div>
+                    <div class="result-item">
+                        <strong>Pesan:</strong> 
+                        <span id="resultMessage">-</span>
+                    </div>
+                    <div class="result-item">
+                        <strong>Usia:</strong> 
+                        <span id="resultAge">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Created By amirsalis_</p>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script src="JS/script.js"></script>
+</body>
+</html>
